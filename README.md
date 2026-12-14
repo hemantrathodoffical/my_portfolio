@@ -1,2 +1,2 @@
 # my_portfolio
-Personal portfolio showcasing my skills, projects, and experience.
+https://hemant-rathod-portfolio.lovable.app/
